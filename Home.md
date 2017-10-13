@@ -4,7 +4,7 @@ airSpring has three different web services you can try out. Read more about each
 
 The first service lets you create a PDF from a sample document built using airSpring's Designer.  The data that you post to this service will be dynamically inserted into the document.  The service will return a URL to the generated PDF.
 
-[<img src="https://info.airspringsoftware.com/hubfs/GitHub%20Diagrams/Generate_ECM_GitHub.png" width=600>](https://github.com/airspringsoftware/tryit)
+[<img src="https://info.airspringsoftware.com/hubfs/GitHub%20Diagrams/Generate_ECM_GitHub.png" width=500>](https://github.com/airspringsoftware/tryit)
 
 [airSpring Personalized Document Sample](https://github.com/airspringsoftware/tryit)
 
